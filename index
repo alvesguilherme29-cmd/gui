@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neymar - Última Copa</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(to right,#009739,#FEDD00);
+    color:white;
+    text-align:center;
+    padding:50px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+section{
+    max-width:900px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+h2{
+    color:#009739;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.7;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+button{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    padding:12px 18px;
+    border:none;
+    border-radius:50%;
+    background:#009739;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    display:none;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Neymar Jr.</h1>
+    <p>A última Copa do Mundo e o legado de um dos maiores jogadores brasileiros.</p>
+</header>
+
+<nav>
+    <a href="#historia">História</a>
+    <a href="#copa">Última Copa</a>
+    <a href="#despedida">Despedida</a>
+    <a href="#legado">Legado</a>
+</nav>
+
+<section id="historia">
+<h2>Quem é Neymar?</h2>
+
+<p>
+Neymar da Silva Santos Júnior nasceu em 5 de fevereiro de 1992, em Mogi das Cruzes,
+São Paulo. Revelado pelo Santos Futebol Clube, rapidamente chamou atenção pelo talento,
+velocidade e habilidade com a bola. Durante sua carreira passou por grandes clubes do
+futebol mundial e tornou-se um dos principais jogadores da Seleção Brasileira.
+</p>
+
+</section>
+
+<section id="copa">
+
+<h2>A última Copa do Mundo</h2>
+
+<p>
+A Copa do Mundo de 2026 foi considerada por Neymar como sua última participação em um
+Mundial. Depois de anos defendendo a Seleção Brasileira, ele entrou em campo sabendo
+que aquele momento poderia marcar o encerramento de sua trajetória em Copas do Mundo.
+Apesar da dedicação da equipe, o Brasil acabou sendo eliminado, encerrando um ciclo
+importante da carreira do camisa 10.
+</p>
+
+</section>
+
+<section id="despedida">
+
+<h2>Despedida da Seleção</h2>
+
+<p>
+Após a eliminação, Neymar afirmou que dificilmente voltaria a disputar outra Copa do
+Mundo. Sua possível despedida da Seleção emocionou muitos torcedores, já que ele foi um
+dos grandes protagonistas do futebol brasileiro durante mais de uma década.
+</p>
+
+</section>
+
+<section id="legado">
+
+<h2>Legado</h2>
+
+<p>
+Mesmo sem conquistar uma Copa do Mundo, Neymar deixa um grande legado para o futebol.
+Está entre os maiores artilheiros da história da Seleção Brasileira e inspirou milhões
+de crianças e jovens a praticarem o esporte. Sua carreira será lembrada pelos dribles,
+gols, assistências e momentos marcantes dentro dos gramados.
+</p>
+
+</section>
+
+<footer>
+<p>Trabalho escolar - Desenvolvimento Web | Neymar Jr.</p>
+</footer>
+
+<button id="topo" onclick="subir()">↑</button>
+
+<script>
+
+let botao=document.getElementById("topo");
+
+window.onscroll=function(){
+
+if(document.documentElement.scrollTop>250){
+botao.style.display="block";
+}else{
+botao.style.display="none";
+}
+
+}
+
+function subir(){
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>
